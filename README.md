@@ -1,4 +1,4 @@
-# なぞりがき れんしゅう
+# なぞりがき
 
 指やタッチペンで、線・形・文字をなぞって練習するWebアプリです。文字を知らない子でも使えます。
 
@@ -11,7 +11,7 @@
 ## とくちょう
 
 - 緑のわっかが動いて「なぞる」ことを知らせるヒント（設定でオン・オフ。初期はオフ）
-- 手本の文字は、UDフォント（BIZ UDPゴシック／BIZ UD明朝）、Klee One（きょうかしょたい風）、KanjiVG（書き順の番号つきの線）から選べる
+- 手本の文字は、UDフォント（BIZ UDPゴシック）、Klee One（きょうかしょたい風）、KanjiVG（書き順の番号つきの線）から選べる
 - KanjiVGはひらがな・カタカナ・数字に対応。ほかの文字はKlee Oneで表示する
 - 道の太さ・インクの色・ペンだけで描くモードを設定できる
 - 作った線は「コード」にして、ほかのiPadへ送れる
@@ -29,7 +29,7 @@
 ## クレジット
 
 - 書き順データ: [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)。座標を丸め、数字の「7」のはじめの短い線を除く変更をしている。このデータ部分は同じ条件（CC BY-SA 3.0）で提供する
-- フォント: BIZ UDPゴシック・BIZ UD明朝・Klee One（Google Fonts, SIL OFL）
+- フォント: BIZ UDPゴシック・Klee One（Google Fonts, SIL OFL）
 
 ---
 
